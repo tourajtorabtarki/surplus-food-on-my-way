@@ -1,0 +1,86 @@
+{
+  "$id": "https://github.com/tourajtorabtarki/surplus-food-on-my-way/locales/schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "One file per language. Keys beginning with 'safety.' are safety-critical and require second-reviewer approval before publishing (see docs/13-language-packs.md). Missing keys fall back to English. Placeholders like {minutes} must be preserved exactly. Plain text only: no HTML, no links, no code.",
+  "properties": {
+    "meta": {
+      "additionalProperties": false,
+      "properties": {
+        "contributors": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "direction": {
+          "enum": [
+            "ltr",
+            "rtl"
+          ]
+        },
+        "language": {
+          "description": "BCP-47 language tag; must match the file name, e.g. fa.json -> \"fa\"",
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$",
+          "type": "string"
+        },
+        "name_english": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "name_native": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "pack_version": {
+          "pattern": "^\\d+\\.\\d+\\.\\d+$",
+          "type": "string"
+        },
+        "source_version": {
+          "description": "Version of en.json this pack was translated from",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$",
+          "type": "string"
+        },
+        "status": {
+          "description": "machine = machine-translated, shown as such in-app; its safety strings still need human review",
+          "enum": [
+            "source",
+            "community",
+            "machine"
+          ]
+        }
+      },
+      "required": [
+        "language",
+        "name_native",
+        "name_english",
+        "direction",
+        "pack_version",
+        "source_version",
+        "contributors",
+        "status"
+      ],
+      "type": "object"
+    },
+    "strings": {
+      "additionalProperties": {
+        "not": {
+          "pattern": "<[a-zA-Z/][^>]*>|https?://"
+        },
+        "type": "string"
+      },
+      "description": "Map of permanent string keys to translated plain text. Empty string = not yet translated (English fallback).",
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)+$"
+      },
+      "type": "object"
+    }
+  },
+  "required": [
+    "meta",
+    "strings"
+  ],
+  "title": "On My Way language pack",
+  "type": "object"
+}

@@ -1,6 +1,7 @@
 # On My Way — Surplus Food on Trips That Already Exist
 
-**STATUS: DESIGN / VISION ONLY — NOT IMPLEMENTED, NOT VALIDATED, NOT PUBLISHED**
+**STATUS: DESIGN / VISION ONLY — NOT IMPLEMENTED, NOT VALIDATED.**
+Published as an open design study for criticism; publication is not validation.
 **Novelty: UNKNOWN. Patentability: UNKNOWN. Success has NOT been declared.**
 
 > Do not create a trip when a suitable trip already exists.
@@ -28,6 +29,11 @@ The components already exist separately: volunteer food-rescue networks (Food Re
 - `docs/10-mvp-los-angeles-pilot.md` — MVP + Los Angeles pilot
 - `docs/11-reality-test.md` — reality test PASS/FAIL
 - `docs/12-platform-spec.md` — web / iOS / Android specification
+- `docs/13-language-packs.md` — downloadable language packs: anyone uploads
+  their language, it is reviewed (safety strings strictly), published, and
+  users download it to switch the whole app instantly, RTL included
+- `locales/` — `en.json` source strings, `fa.json` Persian pack,
+  `template.json` + `schema.json` for contributors
 - `CHANGELOG.md`, `VERSION`, `MANIFEST.md`
 
 Direction: Touraj Torabtarki. Design study: Muse 2. No implementation, validation, or deployment is implied.
