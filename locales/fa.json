@@ -4,8 +4,8 @@
     "name_native": "فارسی",
     "name_english": "Persian",
     "direction": "rtl",
-    "pack_version": "1.0.0",
-    "source_version": "1.0.0",
+    "pack_version": "1.1.0",
+    "source_version": "1.1.0",
     "contributors": [
       "Muse 2 (design study)"
     ],
@@ -60,6 +60,8 @@
     "safety.handoff_check": "پیش از ترک محل، مطمئن شوید نقطهٔ تحویل غذا را پذیرفته است.",
     "status.design_only": "فقط مطالعهٔ طراحی است — هنوز اپ کاری نیست.",
     "error.pack_incompatible": "این بستهٔ زبان به نسخهٔ جدیدتر اپ نیاز دارد.",
-    "error.no_match": "برای این سفر تطابق امنی وجود ندارد."
+    "error.no_match": "برای این سفر تطابق امنی وجود ندارد.",
+    "settings.request_language": "زبان‌تان را بگویید — برایتان آماده می‌کنیم",
+    "settings.request_language_done": "درخواست رسید. وقتی بستهٔ زبان شما آماده شد خبرتان می‌کنیم."
   }
 }

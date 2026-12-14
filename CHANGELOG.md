@@ -1,4 +1,10 @@
 # Changelog
+## 0.2.1 — 2026-12-14
+Demand-first clarification (Touraj): "Tell us your language — we will
+prepare it for you." Users request a language (new Language request issue
+template); we build the pack on demand, review, publish for download.
+Contributor upload is a side door, not the front door.
+
 ## 0.2.0 — 2026-12-14
 Language-pack system added (Touraj's direction): `docs/13-language-packs.md`,
 `locales/en.json` source strings, `locales/fa.json` Persian pack (RTL),

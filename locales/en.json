@@ -4,7 +4,7 @@
     "name_native": "English",
     "name_english": "English",
     "direction": "ltr",
-    "pack_version": "1.0.0",
+    "pack_version": "1.1.0",
     "source_version": "1.0.0",
     "contributors": [
       "Muse 2 (design study)"
@@ -60,6 +60,8 @@
     "safety.handoff_check": "Confirm the receiving point accepted the food before leaving.",
     "status.design_only": "Design study only — not yet a working app.",
     "error.pack_incompatible": "This language pack needs a newer app version.",
-    "error.no_match": "No safe match for this trip."
+    "error.no_match": "No safe match for this trip.",
+    "settings.request_language": "Tell us your language — we will prepare it for you",
+    "settings.request_language_done": "Request received. We will notify you when your language pack is ready."
   }
 }

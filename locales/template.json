@@ -5,7 +5,7 @@
     "name_english": "<your language, in English>",
     "direction": "ltr or rtl",
     "pack_version": "0.1.0",
-    "source_version": "1.0.0",
+    "source_version": "1.1.0",
     "contributors": [
       "<your name or handle>"
     ],
@@ -60,6 +60,8 @@
     "safety.handoff_check": "",
     "status.design_only": "",
     "error.pack_incompatible": "",
-    "error.no_match": ""
+    "error.no_match": "",
+    "settings.request_language": "",
+    "settings.request_language_done": ""
   }
 }

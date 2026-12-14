@@ -1,30 +1,36 @@
 # Language packs / بسته‌های زبان
 
-Every language is a downloadable pack. Pick your language in the app,
-the pack downloads, and the whole app switches instantly — including
-right-to-left layout for Persian, Arabic, Hebrew, Urdu and similar.
+> **Tell us your language — we will prepare it for you.**
+> زبان‌تان را بگویید — برایتان آماده می‌کنیم.
 
-## Add your language (5 steps)
+Every language is a downloadable pack, prepared **on demand**: you request
+your language, we build the pack, review it, publish it, and you download
+it in the app — the whole app switches instantly, including right-to-left
+layout for Persian, Arabic, Hebrew, Urdu and similar. You do not need to
+translate anything or upload any file.
 
-1. Copy `template.json` to `<tag>.json` using your BCP-47 language tag
-   (e.g. `es.json`, `ar.json`, `tr.json`).
-2. Fill in `meta` (set `direction` to `rtl` if your language is
-   right-to-left) and translate the strings. Leave a string empty if you
-   are unsure — the app falls back to English for that string.
-3. Keep placeholders exactly as they are: `{minutes}`, `{distance}`,
-   `{percent}`. Plain text only — no HTML, no links.
-4. Keys starting with `safety.` are safety-critical. Translate them with
-   extra care; a second fluent speaker must review them before publishing.
-   Until then, users see those warnings in English.
-5. Open a pull request. Automated checks validate the file against
-   `schema.json`; maintainers review and publish it to the pack registry.
+## Request your language
+
+Open an issue with the **Language request** template and just name your
+language. That is all. Most-requested languages are prepared first, and
+we notify you when your pack is ready to download.
 
 ## Files
 
 - `en.json` — source strings (the meaning every pack must preserve)
-- `fa.json` — Persian pack (فارسی), first community pack, RTL
-- `template.json` — blank starting point for new languages
+- `fa.json` — Persian pack (فارسی), first pack, RTL
+- `template.json` — blank starting point (side door, see below)
 - `schema.json` — machine-checkable pack format
+
+## Side door for contributors (optional)
+
+Community contributors may still propose a pack or corrections: copy
+`template.json` to `<tag>.json` (BCP-47 tag, e.g. `es.json`), fill in
+`meta` and the strings, keep placeholders like `{minutes}` exactly, plain
+text only, and open a pull request. Keys starting with `safety.` are
+safety-critical and need a second fluent reviewer before publishing;
+until then users see those warnings in English. This is a side door,
+never the front door — requesting is enough.
 
 ## Found a mistake?
 

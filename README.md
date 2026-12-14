@@ -29,9 +29,11 @@ The components already exist separately: volunteer food-rescue networks (Food Re
 - `docs/10-mvp-los-angeles-pilot.md` — MVP + Los Angeles pilot
 - `docs/11-reality-test.md` — reality test PASS/FAIL
 - `docs/12-platform-spec.md` — web / iOS / Android specification
-- `docs/13-language-packs.md` — downloadable language packs: anyone uploads
-  their language, it is reviewed (safety strings strictly), published, and
-  users download it to switch the whole app instantly, RTL included
+- `docs/13-language-packs.md` — downloadable language packs, demand-first:
+  **tell us your language — we will prepare it for you.** Users request a
+  language, we build the pack on demand, review it (safety strings
+  strictly), publish it, and users download it to switch the whole app
+  instantly, RTL included
 - `locales/` — `en.json` source strings, `fa.json` Persian pack,
   `template.json` + `schema.json` for contributors
 - `CHANGELOG.md`, `VERSION`, `MANIFEST.md`

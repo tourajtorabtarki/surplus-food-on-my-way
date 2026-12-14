@@ -8,15 +8,28 @@ Patentability: UNKNOWN. Success has NOT been declared.
 ## The idea (Touraj, 2026-12-14)
 
 The app does not ship with one fixed language and does not embed a translator.
-Every language is a separate, downloadable **language pack**:
+Every language is a separate, downloadable **language pack** — and the model
+is **demand-first**, not contributor-upload-first:
 
-1. A contributor prepares a pack for their language.
-2. They upload it (pull request to this repository, or the future in-app
-   submission form that produces the same file).
-3. We review it — lightly for ordinary strings, strictly for safety strings.
-4. The approved pack is published to the pack registry.
-5. Any user downloads the pack inside the app and the whole app switches to
-   that language immediately. Done.
+> **Tell us your language — we will prepare it for you.**
+> زبان‌تان را بگویید — برایتان آماده می‌کنیم.
+
+1. A user requests their language — one tap in-app (future) or the
+   **Language request** issue form in this repository today. No file,
+   no translation work, no technical skill asked of the user.
+2. We build the pack on demand, quickly, from `locales/en.json`.
+3. We review it — lightly for ordinary strings, strictly for safety strings
+   (see the safety gate below; a requested pack is never rushed past it).
+4. The approved pack is published to the pack registry and the requester
+   is notified.
+5. The user downloads the pack inside the app and the whole app switches to
+   that language immediately. Done. Every later speaker of that language
+   simply downloads the same pack.
+
+Demand decides the order: the most-requested language is prepared next.
+Community contributors may still propose a pack or corrections via pull
+request, but that is a side door, never the front door — nobody should
+have to build their own language pack to use the app in their language.
 
 Problems found later are reported as issues and fixed in the next pack
 version. Build first, listen, repair — but never ship an unreviewed
@@ -92,16 +105,22 @@ One wrong word here can hurt someone.
 
 Language and culture are free. Safety is locked.
 
-## Upload → review → publish → download
+## Request → we prepare → review → publish → download
 
 | Stage | What happens | Who |
 |---|---|---|
-| Upload | Contributor copies `locales/template.json`, fills it in, opens a pull request adding `locales/<tag>.json` (or edits an existing pack) | Anyone |
+| Request | User names their language via the **Language request** issue form (today) or one tap in-app (future). That is all we ask of them | User |
+| Prepare | We build `locales/<tag>.json` on demand from the English source, in request order — most-requested first | Us |
 | Automated validation | JSON parses; meta complete; placeholders intact; no HTML/links; coverage % computed; safety strings diffed | CI |
-| Review | Ordinary strings: light review. Safety strings: second fluent reviewer required | Maintainers + community reviewers |
-| Publish | Merged pack is versioned and added to the pack registry index the app reads | Maintainers |
-| Download | User picks a language in-app; pack downloads (small JSON, works offline after); UI switches instantly incl. RTL/LTR | User |
+| Review | Ordinary strings: light review. Safety strings: second fluent reviewer required before they replace English | Maintainers + community reviewers |
+| Publish | Pack is versioned, added to the pack registry index the app reads, and the requester is notified | Maintainers |
+| Download | User picks the language in-app; pack downloads (small JSON, works offline after); UI switches instantly incl. RTL/LTR | User |
 | Update | App checks pack version; updates download in background; user can pin/rollback a pack version | App |
+
+Side door (optional): community contributors may still submit a pack or
+corrections by pull request using `locales/template.json`. Same validation,
+same safety gate. But the front door is the request: tell us your language,
+we prepare it for you.
 
 No account is required to download a pack. No pack may contain tracking,
 advertising, or sponsored wording; a pack that does is removed from the
