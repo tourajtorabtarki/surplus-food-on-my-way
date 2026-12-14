@@ -1,0 +1,2 @@
+# Reality Test
+Pre-register before pilot: successful transfers, measured added km/min, delivered vs wasted, failed pickup/dropoff, safety/privacy incidents, volunteer burden, recipient usefulness, cost per successful transfer; comparison arm existing rescue model. Kill criteria: safety incident pattern, cost > comparison, detour caps routinely exceeded, volunteer supply near zero. Thresholds fixed in pilot protocol before data. See DESIGN.md §21.
